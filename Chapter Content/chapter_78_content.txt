@@ -1,0 +1,1608 @@
+Chapter 78 - TELECOMMUNICATIONS
+ARTICLE I. - IN GENERAL
+Sec. 78-1. - Issuance of licenses authorized.
+The County is hereby authorized to issue licenses for the installation, operation,
+and maintenance of cables on County owned land for the transmission of television
+signals. The licensees can use said cables only for the purpose of transmitting cable
+television signals to incorporated areas of the County where the licensee has been
+granted a franchise. The license shall not include permission to install, operate
+or maintain transmitters, relay stations, towers, or other structures associated with
+cable television service. Nothing in this chapter shall give the licensee the right
+or privilege to provide cable television service in the unincorporated areas of the
+County.
+(Code 1980, § 14-70; Ord. No. 80-O-39, 10-20-1980.)
+Secs. 78-2—78-39. - Reserved.
+ARTICLE II. - CABLE TELEVISION ORDINANCE
+DIVISION 1. - GENERALLY
+Sec. 78-40. - Short title.
+This article shall be known and may be cited as the Cook County Cable Television Ordinance.
+Sec. 78-41. - Purpose.
+The purpose of this article is to:
+(1)
+Provide for the franchising and regulation of cable television systems within the
+unincorporated areas of the County;
+(2)
+Provide for the payment of a fee and other valuable consideration to the County for
+the right and franchise to construct and operate cable television systems in the unincorporated
+areas of the County, and for the use of County property in the construction and operation
+of cable television systems, and to compensate the County for costs associated therewith;
+(3)
+Provide for the authority of the County to regulate the rates and fees to be charged
+by grantee under this article;
+(4)
+Provide for the development of cable television as a means to improve communication
+between and among the persons and public institutions of the County; and
+(5)
+Provide remedies and prescribe penalties for violation of this article and the franchises
+granted under this article.
+(Code 1980, § 7-72; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-19, 6-2-1986; Ord.
+No. 86-O-20, 6-2-1986; Ord. No. 17-1165, 3-8-2017.)
+Sec. 78-42. - Definitions.
+The following words, terms, phrases and their derivations, when used in this article
+shall have the meanings ascribed to them in this section, except where the context
+clearly indicates a different meaning:
+Auxiliary services
+means any communication service in addition to regular subscriber services, including,
+but not limited to services for which a per program or per channel charge is made,
+pay TV, burglar alarm services, data or other electronic transmission services and
+home shopping services, interactive two-way services and any other service utilizing
+any facility or equipment of a cable television system operating pursuant to a franchise
+granted under this article.
+Cable television system, CATV system and system
+mean any nonbroadcast facility consisting of a set of transmission paths and associated
+signal generation, reception and control equipment, that distributes or is designed
+to distribute to subscribers audio, video and other forms of electronic or electrical
+signals, but such term shall not include any such facility that serves or will serve
+only subscribers in one or more multiple unit dwelling under common ownership, control
+or management and does not use the public way.
+Channel
+means a band of frequencies six megahertz wide in the electromagnetic spectrum capable
+of carrying either one audiovisual television signal and a few nonvideo signals or
+a large number of nonvideo signals.
+Converter
+means an electronic device which converts signals to a frequency not susceptible
+to interference within the television receiver of a subscriber, and by an appropriate
+channel selector, also permits a subscriber to view all signals delivered at designated
+dial locations.
+Department
+means the Department of Revenue.
+Depreciated replacement value
+means an amount to be determined which represents the cost to duplicate or replace
+or reconstruct all the tangible assets, as built, less deductions for depreciation
+representing the actual period in which such facilities have been in place in the
+franchise area compared to the estimated useful life of such tangible assets, such
+estimate to be performed by a qualified and nationally recognized professional chosen
+by the County, expert in assessing and appraising cable television assets.
+Easement license
+means a license issued pursuant to
+Section 78-1
+for the installation, operation, and maintenance of cables on County-owned land only
+for the purpose of transmitting cable television signals to incorporated areas of
+the County where the licensee has been granted a franchise.
+Fair market value
+means the price that a willing buyer would pay to a willing seller for the cable
+television system in question, based on the system valuation methods then prevailing
+in the industry.
+Federal Communications Commission
+and
+FCC
+mean the present Federal agency of that name as constituted by the Communication
+Act of 1934, or any successor agency created by the United States Congress.
+FM services
+means broadcast of audio signals only on a broadband standard FM frequency.
+Franchise
+means the nonexclusive rights granted under this article to construct and operate
+a cable television system along the public ways owned by the County, or within specified
+areas of unincorporated Cook County, and is not intended to include any license or
+permit required for the privilege of transacting and carrying on a business, as may
+be required by other ordinances and laws.
+Franchise area
+means that portion of unincorporated Cook County for which a franchise is granted
+under the authority of this article.
+Grantee
+means the natural person, partnership, domestic and foreign corporation, association,
+joint venture or organization of any kind granted a franchise by the County under
+this article and its lawful successor, transferee or assignee.
+Gross revenues
+means all revenue derived directly or indirectly from the operation or use of all
+or part of a cable television system franchised pursuant to this article by the grantee,
+its affiliates, subsidiaries, parents and any person in which the grantee has a financial
+interest including, but not limited to, revenue from regular subscriber service fees,
+auxiliary service fees, installation and reconnection fees, leased channel fees, converter
+rentals, studio rental, production equipment and personnel fees and advertising revenues;
+provided, however, that this shall not include any taxes on services furnished by
+the grantee herein, imposed directly upon any subscriber or user by the State, local
+or other governmental unit and collected by the grantee on behalf of said governmental
+unit.
+Net profit
+means the amount remaining after deducting from gross revenues all of the actual,
+direct and indirect, expenses associated with operating the cable television system
+including the franchise fee, depreciation and Federal or State income taxes, using
+generally accepted accounting practices.
+Potential subscribers
+means those persons within the jurisdiction of the franchise who are not subscribers
+or who have refused system services.
+Public way
+means the surface, the air space above the surface and the area below the surface
+of any public street, highway, lane, path, alley, sidewalk, boulevard, drive, bridge,
+tunnel, park, parkways, waterways, utility easements or other public rights-of-way
+owned by the County which entitles the County and the grantee to the use thereof for
+the purpose of installing and maintaining the grantee's cable television system. No
+reference in this article or in any franchise, to the public way shall be deemed to
+be a representation or guarantee by the County that its title to any property is sufficient
+to permit its use for such purpose, and the grantee shall, by its use of such terms,
+be deemed to gain only such rights to use property in the franchise area as the County
+may have the undisputed right and power to give.
+Regular subscriber service
+means the distribution to subscribers of signals over the cable television system
+on all channels except those for which a per-program or per-channel charge is made,
+two-way services, and those intended for reception by equipment other than a television
+broadcast receiver.
+Subscriber
+means any person who receives the regular subscriber service and/or any one or more
+of such other services as may be provided by the grantee's cable television system
+and does not further distribute such service.
+Two-way service
+means a service in which the subscriber or any other location shall have the capability
+to choose whether or not to respond immediately or by sequential delay by utilizing
+any type of terminal equipment whatever, by push-button code, dial code, meter, voice,
+video signal, or any other means, to any type of electronic, including, but not limited
+to, audio and video, electrical or mechanically produced signal, display and/or interrogation.
+User
+means a person or organization utilizing a system channel or system equipment and
+facilities for purposes of production and/or transmission of material, as contrasted
+with receipt thereof in a subscriber capacity.
+(Code 1980, § 7-73; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-19, 6-2-1986; Ord. No. 86-O-20, 6-2-1986; Ord. No. 92-O-53, art. III, § 12(3),
+11-16-1992.)
+Sec. 78-43. - Delegation of powers.
+Any right, power or duty of the County, the County Board, or any official of the County
+under this article may be transferred or delegated by ordinance, resolution, or other
+appropriate action of the Board to an appropriate officer, employee, or department
+of the County, or any other legal authority.
+(Code 1980, § 7-117; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-44. - Modifications and exceptions.
+The County may allow modifications and exceptions to provisions of this article when:
+(1)
+In the opinion of the County, the provision of cable television service to the franchise
+area can be performed only when terms and conditions of this article are modified
+or excepted;
+(2)
+Service would be provided by an extension of a municipal franchise previously awarded
+to an applicant and, in the opinion of the County, such municipal franchise can be
+considered to provide the intended objective of a term or condition of this article
+being modified or excepted; and
+(3)
+The modification or exception, and any term or condition attached to the modification
+or exception, are specified in and made part of the franchise agreement.
+(Code 1980, § 7-118; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-45. - Advisory committee.
+There is hereby created the County Cable Television Advisory Committee composed of
+five individuals to be appointed by the President with the advice and consent of the
+County Board. Three of the members of the Advisory Committee should be residents of
+the unincorporated area of the County and two may be residents from any location in
+the County and shall have technical expertise in the field. The committee shall act
+in an advisory capacity to the County Board and will consider those matters referred
+to it by the County Board, including coordination and review of areas of concern involving
+the County Board, local communities and cable companies. The members of the committee
+shall serve without compensation.
+(Code 1980, § 7-119; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-19, 6-2-1986; Ord.
+No. 86-O-20, 6-2-1986.)
+Sec. 78-46. - Penalties.
+(a)
+In addition to recovery of any monies owed by grantee to the County or damages to
+the County as a result of any acts or omissions by grantee pursuant to this article
+or the franchise, the County in its sole discretion may charge to and collect from
+the letter of credit provided for in
+Section 78-101
+, the following penalties:
+(1)
+For failure to complete system construction and provide service in accordance with
+grantee's franchise, unless the County approves the delay, the penalty shall be $200.00
+per day for each day, or part thereof, such failure occurs or continues.
+(2)
+For failure to provide data, documents, reports or information or to cooperate with
+the County during any performance evaluation meeting provided for in
+Section 78-88
+, the penalty shall be $50.00 per day for each day, or part thereof, such failure
+occurs or continues.
+(3)
+For failure to test, analyze and report on the performance of the system following
+a request by the County, the penalty shall be $50.00 per day for each day, or part
+thereof, such failure occurs or continues.
+(4)
+For failure by grantee to comply with construction, operation, or maintenance standards
+within 45 days following notice from the County, the penalty shall be $50.00 per day
+for each day, or part thereof, such failure occurs or continues.
+(b)
+Exclusive of the penalties set out above in this section, persons, whether natural
+or artificial, or commercial entities who violate any of the provisions of this article
+shall be subject to a fine not to exceed $500.00 for each offense. Each day a violation
+continues or is permitted to exist shall constitute a separate and distinct offense.
+In addition to any penalty which may be imposed in this article, the County may initiate
+injunctive relief, including the issuance of temporary restraining orders and preliminary
+injunctions in the Circuit Court of Cook County, to abate any violation of this article
+the continuation of which would be injurious to the welfare of the residents or which
+would frustrate or defeat the intent and purpose of this article.
+(Code 1980, § 7-115; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-47. - Failure to enforce franchise.
+The grantee shall not be excused from complying with any of the terms and conditions
+of this article or the franchise by any failure of the County upon any one or more
+occasions to insist upon the grantee's performance or to seek the grantee's compliance
+with any one or more of such terms or conditions.
+(Code 1980, § 7-109; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-48. - Acceptance.
+(a)
+Except as expressly provided otherwise in this article, the grantee shall have no
+recourse whatsoever against the County for any loss, cost or expense or damages arising
+out of the terms, conditions and provisions or requirements of this article or the
+franchise or because of the County's granting or enforcement thereof nor for the County's
+failure to have the authority to grant the franchise.
+(b)
+The grantee expressly acknowledges that upon accepting the right, privilege and franchise
+granted by this article, it did so relying upon its own investigation and understanding
+of the power and authority of the County in connection with the system and this article.
+By the acceptance of this franchise, the grantee agrees that it will not at any time
+set up against the County in any claim or proceeding any provision, condition or term
+of this article as unreasonable, arbitrary or void or that the County had no power
+or authority to make such provision, term or condition a part of this article.
+(c)
+The grantee by acceptance of the right, privilege and franchise under this article
+acknowledges that it has not been induced to enter into the franchise by any understanding
+or proviso or other statement whether verbal or written by or on behalf of the County
+concerning any term or condition of this article or the franchise not expressed in
+this article. The grantee further pledges that no promise or inducement, oral or written,
+has been made to any County employee or official regarding receipt of the cable television
+franchise.
+(d)
+The grantee further acknowledges by acceptance of the right, privilege and franchise,
+that it has carefully read the terms and conditions of this article and is willing
+to and does accept all reasonable risks of the meaning of the provisions, terms and
+conditions in this article.
+(e)
+In the event the grantee shall accept the right, privilege and franchise to establish,
+construct, operate and maintain the system in accordance with and pursuant to the
+provisions, terms and conditions of this article, the grantee shall execute a written
+acceptance within 30 days after the granting of the franchise, unless said period
+is extended by the County Board at its sole discretion.
+(f)
+The decision of the County Board concerning grantee selection and awarding of the
+franchise shall be final.
+(g)
+In case of conflict or ambiguity between this article, the franchise and the grantee's
+franchise application, the grantee agrees that the franchise shall prevail.
+(Code 1980, § 7-107; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-19, 6-2-1986; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-49. - Time essence of agreement/Force Majeure.
+Whenever this article or the franchise sets forth any time for any act to be performed
+by the grantee, such time shall be deemed of the essence and the grantee's failure
+to perform within the time allotted shall, in all cases, be sufficient grounds for
+the County to invoke the remedies available under the terms and conditions of this
+article and the franchise. Whenever a period of time is provided for in this article
+for either the County or the grantee to do or perform any act or obligation, neither
+party shall be liable for any delays due to war; riot; insurrection; rebellion; strike;
+lockout; unavoidable casualty or damage to personnel, materials or equipment; fire;
+flood; storm; earthquake; tornado; orders of a court of competent jurisdiction; any
+act of God; or any cause beyond the control of said party. Said delay shall cause
+the time period to be extended for the amount of time said party is so delayed. An
+act or omission shall not be deemed to be beyond a grantee's control if committed,
+omitted, or caused by a corporation or other business entity which holds a controlling
+interest in the grantee, whether held directly or indirectly. Further, the failure
+of a grantee to obtain financing, or to pay any money due from it to any person, including
+the County, for whatever reason, shall not be an act or omission which is beyond the
+grantee's control.
+(Code 1980, § 7-113; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-20, 6-2-1986.)
+Sec. 78-50. - Compliance with State and Federal law.
+The grantee shall, at all times, comply with all laws of the State and federal government
+and the rules and regulations of any federal or state administrative agency.
+(Code 1980, § 7-108; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-51. - Cable and video customer protection law.
+(a)
+Adoption.
+The regulations of the Cable and Video Customer Protection Law (220 ILCS 5/70-501)
+are hereby adopted by reference and made applicable to the cable or video providers
+offering services within unincorporated Cook County.
+(b)
+Amendments.
+Any amendment to the Cable and Video Customer Protection Law that becomes effective
+after the effective date of this section shall be incorporated into this section by
+reference, and shall be applicable to cable or video providers offering services within
+unincorporated Cook County. However, any amendment that makes its provisions optional
+for adoption by any unit of local government shall not be incorporated into this section
+by reference without formal action by the Cook County Board of Commissioners.
+(c)
+Enforcement.
+The County does hereby declare its intent to enforce all of the customer service
+and privacy protection standards of the Cable and Video Protection Law with respect
+to complaints received from residents within unincorporated Cook County.
+(d)
+Penalties.
+The County, pursuant to 220 ILCS 5/70-501(r)(1), does hereby provide for a schedule
+of penalties for any material breach of the Cable and Video Protection Law by cable
+or video providers in addition to the penalties provided in the law. The monetary
+penalties shall apply on a competitively neutral basis and shall not exceed $750.00
+for each day of the material breach, and shall not exceed $25,000.00 for each occurrence
+of a material breach per customer.
+(1)
+Material breach means any substantial failure of a cable or video provider to comply
+with service quality and other standards specified in any provision of the law.
+(2)
+The County shall give the cable or video provider written notice of any alleged material
+breaches of the law and allow such provider at least 30 days from the receipt of the
+notice to remedy the specified material breach.
+(3)
+A material breach, for the purposes of assessing penalties, shall be deemed to occur
+for each day that a material breach has not been remedied by the cable or video service
+provider after the notice in Subsection (2).
+(e)
+Customer Credits.
+The County hereby adopts the schedule of customer credits for violations. Those credits
+shall be as provided for in the provisions of 220 ILCS 5/70-501(s) and applied on
+the statement issued to the customer for the next billing cycle following the violation
+or following the discovery of the violation. The cable or video provider is responsible
+for providing the credits and the customer is under no obligation to request the credit.
+(f)
+Severability.
+If any provision of this section, or the application of any provision of this section,
+is held unconstitutional or otherwise invalid, such occurrence shall not affect other
+provisions of this section, or their application, that can be given effect without
+the unconstitutional or invalid provision or its application. Each unconstitutional
+or invalid provision, or application of such provision, is severable, unless otherwise
+provided by this section.
+(g)
+Effective Date.
+This section shall be effective on January 1, 2008.
+(Ord. No. 08-O-05, 12-18-2007.)
+Sec. 78-52. - Cable/video service provider fee and PEG access support fee.
+(a)
+Purpose.
+This section is intended to establish the service provider fee and the PEG access
+support fee that the Cable and Video Competition Law authorizes units of local government
+to impose upon a Holder under 220 ILCS 5/21-801. This section is also intended to
+and shall supersede
+Section 78-42
+.
+(b)
+Definitions.
+The following words, terms and phrases, when used in this division, shall have the
+meanings ascribed to them in this section, except where the context clearly indicates
+a different meaning:
+Cable service
+means that term as defined in 47 U.S.C. § 522(6).
+Commission
+means the Illinois Commerce Commission.
+Gross revenues
+means all consideration of any kind or nature, including, without limitation, cash,
+credits, property, and in-kind contributions received by the Holder for the operation
+of a cable or video system to provide cable service or video service within the Holder's
+cable service or video service area within unincorporated Cook County.
+(1)
+Gross revenues shall include the following:
+a.
+Recurring charges for cable or video service;
+b.
+Event-based charges for cable service or video service, including, but not limited
+to, pay-per-view and video-on-demand charges;
+c.
+Rental of set-top boxes and other cable service or video service equipment;
+d.
+Service charges related to the provision of cable service or video service, including,
+but not limited to, activation, installation, and repair charges;
+e.
+Administrative charges related to the provision of cable service or video service,
+including, but not limited to, service order and service termination charges;
+f.
+Late payment fees or charges, insufficient funds check charges, and other charges
+assessed to recover the costs of collecting delinquent payments;
+g.
+A pro rata portion of all revenue derived by the Holder or its affiliates pursuant
+to compensation arrangements for advertising or for promotion or exhibition of any
+products or services derived from the operation of the Holder's network to provide
+cable service or video service within unincorporated Cook County. The allocation shall
+be based on the number of subscribers within unincorporated Cook County divided by
+the total number of subscribers in relation to the relevant regional or national compensation
+arrangement;
+h.
+Compensation received by the Holder that is derived from the operation of the Holder's
+network to provide cable service or video service with respect to commissions that
+are received by the Holder as compensation for promotion or exhibition of any products
+or services on the Holder's network, such as a "home shopping" or similar channel,
+subject to Subsection (i);
+i.
+In the case of a cable service or video service that is bundled or integrated functionally
+with other services, capabilities, or applications, the portion of the Holder's revenue
+attributable to the other services, capabilities, or applications shall be included
+in the gross revenue, unless the Holder can reasonably identify the division or exclusion
+of the revenue from its books and records that are kept in the regular course of business;
+j.
+The service provider fee permitted by 220 ILCS 5/21-801(b).
+(2)
+Gross revenues do not include any of the following:
+a.
+Revenues not actually received, even if billed, such as bad debt, subject to 220 ILCS
+5/21-801(c)(1)(vi);
+b.
+Refunds, discounts, or other price adjustments that reduce the amount of gross revenues
+received by the Holder of the State-issued authorization to the extent the refund,
+rebate, credit, or discount is attributable to cable service or video service;
+c.
+Regardless of whether the services are bundled, packaged, or functionally integrated
+with cable service or video service, any revenues received from services not classified
+as cable service or video service, including, without limitation, revenue received
+from telecommunication services, information services, or the provision of directory
+or Internet advertising, including yellow pages, white pages, banner advertisement,
+and electronic publishing or any other revenues attributed by the Holder to noncable
+service or nonvideo service in accordance with the Holder's books and records and
+records kept in the regular course of business and any applicable laws, rules, regulations,
+standards, or orders;
+d.
+The sale of cable services or video services for resale in which the purchaser is
+required to collect the service provider fee from the purchaser's subscribers to the
+extent the purchaser certifies in writing that it will resell the service within unincorporated
+Cook County and pay the fee permitted by 220 ILCS 5/21-801(b) with respect to the
+service;
+e.
+Any tax or fee of general applicability imposed upon the subscribers or the transaction
+by a city, State, federal, or any other governmental entity and collected by the Holder
+of the State-issued authorization and required to be remitted to the taxing entity,
+including sales and use taxes;
+f.
+Security deposits collected from subscribers;
+g.
+Amounts paid by subscribers to "home shopping" or similar vendors for merchandise
+sold through any home shopping channel offered as part of the cable service or video
+service.
+(3)
+Revenue of an affiliate of a Holder shall be included in the calculation of gross
+revenues to the extent the treatment of the revenue as revenue of the affiliate rather
+than the Holder has the effect of evading the payment of the fee permitted by 220
+ILCS 5/21-801(b) which would otherwise be paid by the cable service or video service.
+Holder
+means a person or entity that has received authorization to offer or provide cable
+or video service from the Commission pursuant to 220 ILCS 5/21-401.
+PEG
+means public, education and governmental.
+PEG access support fee
+means the amount paid under this section and 220 ILCS 5/21-801(d) by the Holder to
+the County for the service areas within Unincorporated Cook County.
+Service
+means the provision of "cable service" or "video service" to subscribers and the
+interaction of subscribers with the person or entity that has received authorization
+to offer or provide cable or video service from the Commission pursuant to 220 ILCS
+5/21-401.
+Service provider fee
+means the amount paid under this section and 220 ILCS 5/21-801 by the Holder to a
+unit of local government for the service areas within its territorial jurisdiction.
+Unincorporated Cook County
+means that portion of Cook County which from time to time is not incorporated in
+any municipality.
+Video service
+means video programming and subscriber interaction, if any, that is required for
+the selection or use of such video programming services, and which is provided through
+wireline facilities located at least in part in the public right-of-way without regard
+to delivery technology, including Internet protocol technology. This definition does
+not include any video programming provided by a commercial mobile service provider
+defined in 47 U.S.C. § 332(d) or any video programming provided solely as part of,
+and via, service that enables users to access content, information, electronic mail,
+or other services offered over the public Internet.
+(c)
+Cable/Video Service Provider Fee Imposed.
+(1)
+A fee is hereby imposed on any Holder providing cable service or video service in
+unincorporated Cook County.
+(2)
+The amount of the fee imposed hereby shall be five percent of the Holder's gross revenues.
+(3)
+The Holder shall notify the County at least ten days prior to the date on which the
+Holder begins to offer cable service or video service in Unincorporated Cook County.
+(4)
+The Holder shall be liable for and pay the service provider fee to the County. The
+Holder's liability for the fee shall commence on the first day of the calendar month
+following 30 days after receipt of the ordinance adopting this section by the Holder.
+The ordinance adopting this section shall be sent by mail, postage prepaid, to the
+address listed on the Holder's application notice sent pursuant to 220 ILCS 5/21-401(b)(6)
+to the County.
+(5)
+The payment of the service provider fee shall be due on a quarterly basis, 45 days
+after the close of the calendar quarter. If mailed, the fee is considered paid on
+the date it is postmarked. Each payment shall include a statement explaining the basis
+for the calculation of the fee.
+(6)
+The fee hereby imposed does not apply to existing cable service or video service providers
+that have an existing franchise agreement with the County in which a fee is paid.
+(7)
+An incumbent cable operator that elects to terminate an existing agreement pursuant
+to 220 ILCS 5/21-301(c) with credit for prepaid franchise fees under that agreement
+may deduct the amount of such credit from the fees that operator owes under this Subsection
+(c).
+(d)
+PEG Access Support Fee Imposed.
+(1)
+A PEG access support fee is hereby imposed on any Holder providing cable service or
+video service in unincorporated Cook County in addition to the fee imposed pursuant
+to Subsection (c).
+(2)
+The amount of the PEG access support fee imposed hereby shall be one percent of the
+Holder's gross revenues or, if greater, the percentage of gross revenues that incumbent
+cable operators pay to the County or its designee for PEG access support in unincorporated
+Cook County.
+(3)
+The Holder shall pay the PEG access support fee to the County or to the entity designated
+by the County to manage PEG access. The Holder's liability for the PEG access support
+fee shall commence on the date set forth in Subsection (c).
+(4)
+The payment of the PEG access support fee shall be due on a quarterly basis, 45 days
+after the close of the calendar quarter. If mailed, the fee is considered paid on
+the date it is postmarked. Each payment shall include a statement explaining the basis
+for the calculation of the fee.
+(5)
+An incumbent cable operator that elects to terminate an existing agreement pursuant
+to 220 ILCS 5/21-301(c) shall pay, at the time they would have been due, all monetary
+payments for PEG access that would have been due during the remaining term of the
+agreement had it not been terminated pursuant to that section. All payments made by
+an incumbent cable operator pursuant to the previous sentence may be credited against
+the fees that that operator owes under this Subsection (d).
+(6)
+The revenue collected shall be placed in a special revenue fund named "PEG Access
+Support Fund" created by the Comptroller, held by the Treasurer of the County, and
+expended exclusively for capital costs associated with PEG access and support for
+the County's Government Access Channel, upon appropriation of the County Board.
+(e)
+Applicable Principles.
+All determinations and calculations under this section shall be made pursuant to
+generally accepted accounting principles.
+(f)
+No Impact on Other Taxes Due from Holder.
+Nothing contained in this section shall be construed to exempt a Holder from any
+tax that is or may later be imposed by the County, including any tax that is or may
+later be required to be paid by or through the Holder with respect to cable service
+or video service. A State-issued authorization shall not affect any requirement of
+the Holder with respect to payment of a County imposed tax, if any, that applies to
+any telephone service provided by the Holder. A State-issued authorization shall not
+affect any requirement of the Holder with respect to payment of the County's 911 or
+E911 fees, taxes or charges.
+(g)
+Audits of Cable/Video Service Provider.
+(1)
+The County will notify the Holder of the requirements it imposes on other cable service
+or video service providers to submit to an audit of its books and records. The Holder
+shall comply with the same requirements the County imposes on other cable service
+or video service providers in its jurisdiction to audit the Holder's books and records
+and to recompute any amounts determined to be payable under the requirements of the
+County. If all local franchises between the County and cable operator terminate, the
+audit requirements shall be those adopted by the County pursuant to the Uniform Penalties,
+Interest and Procedures Ordinance (
+Section 34-60
+et seq.) No acceptance of amounts remitted should be construed as an accord that
+the amounts are correct.
+(2)
+Any additional amount due after an audit shall be paid within 30 days after the County's
+submission of an invoice for the sum.
+(h)
+Late Fees/Payments.
+All fees due, and payments which are past due, shall be governed by the Uniform Penalties,
+Interest and Procedures Ordinance.
+(i)
+Severability.
+If any provision of this section, or the application of any provision of this section,
+is held unconstitutional or otherwise invalid, such occurrence shall not affect other
+provisions of this section, or their application, that can be given effect without
+the unconstitutional or invalid provision or its application. Each unconstitutional
+or invalid provision, or application of such provision, is severable, unless otherwise
+provided by this section.
+(Ord. No. 08-O-06, 12-18-2007; Ord. No. 19-1553, 5-23-2019.)
+Secs. 78-53—78-80. - Reserved.
+DIVISION 2. - FRANCHISES
+Sec. 78-81. - Requirement of a franchise.
+No person, firm, company, corporation or association shall construct, install, maintain
+or operate a cable television system within unincorporated Cook County or within any
+other public property owned by the County, unless an easement license or a franchise
+has first been obtained pursuant to the provisions of this article and unless such
+easement license or franchise is in full force and effect. Such easement license or
+franchise shall not take the place of any other license or permit which may be legally
+required of the grantee in order to conduct such a business. An easement license does
+not authorize the licensee to provide service to subscribers.
+(Code 1980, § 7-74; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-20, 6-2-1986.)
+Sec. 78-82. - Franchise areas.
+The County Board may grant cable television franchises within specified unincorporated
+areas of the County.
+(Code 1980, § 7-75; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-20, 6-2-1986.)
+Sec. 78-83. - Franchise applications.
+(a)
+After receiving applications for a franchise, the County Board, after considering
+financial, technical, programming and rate proposals and the legal and character qualifications
+of the applicants, may, by ordinance, grant one or more nonexclusive franchises creating
+a right to construct and operate a cable television system within the public ways
+of specified areas of unincorporated Cook County. Franchises will be granted to the
+applicants which in the County Board's judgment may best serve the public interest;
+provided, however, no provision of this article shall be deemed or construed as to
+require the County Board to grant a franchise. In determining which applicant will
+best serve the public interest, due consideration will be given applicants which are
+servicing adjacent municipalities.
+(b)
+The application for a cable television franchise shall be submitted to the County's
+Chief Administrative Officer, or its designee, on a written application form furnished
+by the County and in accordance with procedures and schedules to be established by
+the County. The application form shall request facts and information the County deems
+appropriate. Within 90 days of receipt of an application, the Office of the Chief
+Administrative Officer shall review the application and present its recommendations
+to the County Board. Applications shall be accompanied by a nonrefundable application
+fee in the amount set out in
+Section 32-1
+, which amount shall be used by the County to offset expenses incurred in the franchising
+and evaluation procedures, including, but not limited to staff time and consulting
+assistance.
+(c)
+An applicant (grantee) to whom the County grants a nonexclusive franchise shall, in
+addition to the nonrefundable fee specified in Subsection (b) of this section, pay
+to the County at the time the grantee files the documents specified in
+Section 78-48
+(e) an amount to be determined by the County Board to be used to offset all direct
+reasonable expenses actually incurred by the County in granting the franchise which
+are not defrayed by fees forthcoming from the provisions of Subsection (b) of this
+section.
+(Code 1980, § 7-76; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-19, 6-2-1986; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-84. - Disclosure and anticollusion.
+Every application for franchise shall include sworn statements by applicant containing
+the following:
+(1)
+If the applicant is a partnership, the names of all partners (including general and
+limited partners) which own, either directly or indirectly, more than a five percent
+interest.
+(2)
+If the applicant is a sole ownership, the name of the sole owner.
+(3)
+If the applicant is a corporation, the names of all directors, officers and shareholders
+owning either directly or indirectly more than five percent of the stock.
+(4)
+A sworn statement certifying that except for circumstances which have been disclosed
+by the applicant in writing to the County:
+a.
+No partner, officer, director or stockholder owning more than five percent of the
+stock of the applicant has ever been convicted of a crime involving moral turpitude
+or is presently under indictment charging such a crime.
+b.
+No partner, officer, director or stockholder owning more than five percent of the
+stock of the applicant has ever been punished or censured in any jurisdiction by a
+court or an administrative agency for any violation or attempted violation of any
+law, rule or order relating to cable television operations.
+c.
+No partner, officer, director or stockholder owning more than five percent of the
+stock of the applicant has ever personally filed for or been principal or officer
+of any company, business, partnership or corporation which was filed for bankruptcy.
+d.
+The applicant is not a party to any pending or threatened litigation in any court
+of law or proceeding by the Securities and Exchange Commission, the FCC or any other
+governmental body in which any franchise held by the applicant is challenged.
+e.
+The applicant has never held a franchise which was revoked.
+f.
+The applicant has never been held by a court of law to be in breach of any contract
+in connection with a cable television franchise held by the applicant.
+g.
+That the applicant is in compliance with all applicable laws and regulations concerning
+the offer and sale of its respective securities.
+(5)
+An anticollusion affidavit in a form substantially as follows:
+The undersigned deponent, of lawful age, being duly sworn, upon oath deposes and says:
+That he/she has lawful authority to execute the within and foregoing proposal; that
+he/she has executed the same by subscribing his/her name hereto under oath for and
+on behalf of said applicant; that applicant has not directly or indirectly entered
+into any agreement except as may be fully disclosed in its proposal, express or implied,
+with any other applicant, having for its object the controlling of the fees or terms
+of such proposal or proposals, the limiting of the proposals or the applicants, that
+applicant has not and will not divulge the sealed proposal to any person whomsoever,
+except those having a partnership or other financial interest with applicant in said
+proposal or proposals, until after the said sealed proposal or proposals are deposited
+with the County.
+Deponent further states that the applicant has not been a party to any illegal collusion
+with any Cook County Official or employee as to quantity, quality, or price in the
+prospective franchise agreement; or in any discussions between applicants and any
+Cook County Official concerning the payment of money or other things of value to County
+personnel for special consideration in the granting of a franchise; that the applicant
+has not paid, given or donated or agreed to pay, give or donate to any officer or
+employee of the County any money or other thing of value, either directly or indirectly,
+in the procuring of the grant of franchise pursuant to this proposal.
+Expand
+Signed:
+_____
+Applicant
+By:
+_____
+Title:
+_____
+Subscribed and sworn to before me this_____day of__________, 20_____.
+_____
+Notary Public
+(Code 1980, § 7-111; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-20, 6-2-1986.)
+Sec. 78-85. - Franchise term and nonexclusivity.
+(a)
+The term of an original franchise shall be no more than 15 years from the date the
+franchise is accepted by the grantee. The term of a renewed franchise shall be no
+more 15 years. No franchise granted pursuant to this article shall give any exclusive
+right to a grantee and every such franchise shall be deemed to reserve the right to
+grant other franchises to use and occupy County property and rights-of-way for any
+purpose on such terms as the County may then deem appropriate.
+(b)
+If any part of the franchise area shall, in accordance with law, be annexed to a municipality,
+the grantee shall continue to provide the existing system for five years, or until
+the expiration of the franchise, whichever time period is less.
+(Code 1980, § 7-77; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-20, 6-2-1986.)
+Sec. 78-86. - Notice to grantee.
+The County shall not take any final action involving the evaluation, modification,
+renewal, revocation or termination of the grantee's franchise unless the County has
+advised the grantee in writing, at least 30 days prior to the meeting at which such
+action shall take place, as to its time, place and purpose.
+(Code 1980, § 7-78; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-87. - Franchise review and modification.
+It shall be the policy of the County to amend a franchise, upon application of the
+grantee, when necessary to enable the grantee to take advantage of technological advancements
+which will afford it an opportunity to more effectively, efficiently, or economically
+serve its subscribers; provided, however, that this Section shall not be construed
+to require the County to make any such amendment. Further, within the term of the
+franchise, the County Board may, after notice and a hearing as required in
+Section 78-86
+, adopt a resolution providing for reasonable and appropriate modification in grantee's
+franchise of a nature that would not result in effectively terminating same, provided
+that no such amendment shall be effective as to the grantee until the grantee files
+with the County an acceptance, with specific reference to the ordinance amending this
+article and that the County shall not make any amendments or modifications to this
+article or a franchise granted under this article which would alter the provisions
+of
+Section 78-90
+(d) during the term of any franchise granted under this article.
+(Code 1980, § 7-79; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-19, 6-2-1986; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-88. - Performance evaluation meetings.
+(a)
+Evaluation meetings between the County and the grantee may be held at any time during
+the term of the franchise at the request or the County or the grantee.
+(b)
+All evaluation meetings shall be open to the public, and the grantee shall notify
+subscribers of all evaluation meetings including any adjourned meetings by announcement
+on the highest use origination channel on the system no less than three times between
+the hours of 7:00 p.m. and 9:00 p.m. for five consecutive days immediately preceding
+each meeting.
+(c)
+Topics which may be discussed at any evaluation meeting may include, but not be limited
+to, service rate structures, franchise fees, penalties, free or discounted services,
+applications of new technologies, system performance, services provided, programming
+offered, customer complaints, privacy, amendments to this article, modifications to
+the franchise, judicial and FCC rulings, line extension policies and grantee or County
+rules.
+(d)
+During a review and evaluation by the County, the grantee shall fully cooperate with
+the County and shall provide such information and documents as the County may request
+to reasonably perform the review.
+(e)
+If at any time during its review, the County determines that reasonable evidence exists
+of inadequate CATV system performance, it may require the grantee to perform tests
+and analysis directed toward the suspected inadequacies. The grantee shall fully cooperate
+with the County in performing such testing and shall prepare results and a report
+if requested within 30 days after notice. Such report shall include the following
+information:
+(1)
+The nature of the complaint or problem which precipitated the special tests.
+(2)
+What system component was tested.
+(3)
+The equipment used and procedures employed in testing.
+(4)
+The method, if any, in which such complaint or problem was resolved.
+(5)
+Any other information pertinent to said tests and analysis which may be required.
+(6)
+Identification and qualifications of the person performing the tests. The County may
+require the test to be supervised at grantee's expense by a professional engineer
+to be appointed by the County, not on the permanent staff of the grantee. The engineer
+should sign all records of special tests and forward to the County such records with
+a report interpreting the results of the test and recommending actions to be taken.
+(f)
+The County's rights under this section shall be limited to requiring tests, analysis
+and reports covering specific subjects and characteristics based on said complaints
+or other evidence when there are reasonable grounds to believe that the complaints
+or other evidence require that tests be performed to protect the public against substandard
+cable service.
+(Code 1980, § 7-80; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-89. - Franchise renewal.
+(a)
+The grantee shall be solely responsible for requesting the County Board, in writing,
+to review the grantee's performance during the term of its franchise, to consider
+the adequacy of the franchise from the standpoint of the County, the grantee, and
+the Federal Communications Commission Rules for Cable Television, and to determine
+the advisability of renewing the grantee's franchise. Unless the County Board shall
+consent to some lesser notice, said request shall be made not less than 12 months
+prior to the franchise expiration date. If no request for renewal is made, the franchise
+shall expire according to its terms; provided, however, that the County Board may
+extend the term of the franchise in six-month increments during the franchise renewal
+process provided for in this section.
+(b)
+The County Board shall hear any interested persons, and shall determine whether or
+not the grantee did reasonably comply with the terms and conditions imposed by this
+article and the franchise. If the County Board determines that the grantee has been
+in reasonable compliance with the terms and conditions imposed by this article and
+the franchise, the County Board may, by resolution, renew the grantee's franchise,
+with any modifications it deems desirable. The County Board shall give due consideration
+to the grantee's performance during the term of the franchise. Request for franchise
+renewal shall be accompanied by a nonrefundable renewal fee in the amount set out
+in
+Section 32-1
+. The County shall also recoup from the grantee all direct expenses incurred pursuant
+to its consideration of renewal of the franchise, whether or not the franchise is
+renewed.
+(c)
+If the County Board does not renew the franchise, the County shall, to the extent
+then permitted by existing law, have the options to either acquire at fair market
+value all the assets of the grantee's operations within the franchise area; or to
+require the sale at fair market value of all such assets to a succeeding grantee;
+or to require the removal of all such assets from the franchise area. Except as provided
+otherwise in the franchise, the County's above-stated options must be exercised within
+one year from the date of the franchise expiration, unless such period is extended
+with the consent of the grantee.
+(Code 1980, § 7-81; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-20, 6-2-1986.)
+Sec. 78-90. - Franchise revocation procedure.
+(a)
+Whenever a grantee shall refuse, neglect or willfully fail to construct, operate or
+maintain its cable television system or to provide service to its subscribers in substantial
+accordance with the terms of this article and the franchise or to comply with the
+conditions of occupancy of any public way or to make required extensions of service
+or shall in any other way substantially violate the terms and conditions of this article,
+the franchise or any applicable rule or regulation, or practices any fraud or deceit
+upon the County or its subscribers, or fails to pay franchise fees when due, or if
+a grantee becomes insolvent, as adjudged by a court of competent jurisdiction, or
+unable to, or unwilling to pay its uncontested debts, or is adjudged bankrupt, or
+seeks relief under the bankruptcy laws, then the franchise may be revoked by the County
+Board.
+(b)
+In the event the County believes that grounds for revocation exist or have existed,
+the County shall notify a grantee, in writing, setting forth the nature and facts
+of such noncompliance. Within 30 days, the grantee shall furnish to the County evidence
+that corrective action has been taken or is being actively and expeditiously pursued,
+or that the alleged violations did not occur, or that the alleged violations were
+beyond the grantee's control. Thereafter, upon 30 days' written notice to the grantee,
+the County Board may hold a hearing on the alleged violation. The County Board, if
+cause is shown, may revoke the franchise after a hearing is held.
+(c)
+In the event that a franchise has been revoked, the County shall have an option, to
+the extent permitted by law, to either purchase the tangible assets of the grantee's
+cable television system previously governed by the franchise at their depreciated
+replacement value; or to assign such rights to purchase to any person, including a
+successor grantee; or to require the removal of all such assets from the franchise
+area. Unless some later date is agreed to by the grantee and except as provided in
+Section 78-92
+, such an option must be exercised within one year from the date of the revocation
+of the franchise, or entry of the final judgment by a court reviewing the question
+of the County Board's revocation, or the entry of a final order upon appeal of same,
+whichever is later.
+(d)
+The termination of a grantee's rights under a franchise shall not affect other rights
+the County may have under the franchise or under any provision of law or ordinance.
+(Code 1980, § 7-82; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-19, 6-2-1986; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-91. - Summary revocation.
+If a grantee arbitrarily and capriciously discontinues service to a substantial number
+of its subscribers or users, the grantee's franchise may be revoked by a resolution
+of the County Board following notice to the grantee and a reasonable opportunity to
+be heard. Notwithstanding the provisions of
+Section 78-86
+, notice to the grantee under this section may be less than 30 days; provided, further,
+the County may seek appropriate judicial or other relief and/or may proceed to exercise
+its rights and powers as provided for in this article.
+(Code 1980, § 7-83; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-19, 6-2-1986; Ord.
+No. 86-O-20, 6-2-1986.)
+Sec. 78-92. - Provision for arbitration.
+In the event the County elects to purchase a grantee's cable television system, or
+any of its assets, and the value therefor cannot be agreed upon, said value shall
+be determined by a panel of arbitrators, which panel may be requested by either the
+County Board or the grantee no sooner than 90 days after notice that the County desires
+to exercise such option. The panel shall be composed of one arbitrator chosen by the
+County, one arbitrator chosen by the grantee, and a third arbitrator chosen by the
+first two. The expenses of the arbitration, including the fees of the arbitrators,
+shall be borne by the parties in such manner as the arbitrators provide in their award,
+but in no event will the County be obligated for more than one-half of said expenses.
+The arbitrators shall follow the rules and procedures of the American Arbitration
+Association except where in conflict with the provisions of this article. The arbitration
+hearing shall take place in the County, unless otherwise agreed to by the parties
+in writing. Notwithstanding any other timetable imposed by this article, the County
+Board shall, within 90 days following notice to it of the decision of the arbitrator
+either withdraw any notice it may have given of its intent or election to acquire
+the grantee's system or any of its assets, or shall affirmatively accept the decision
+of the arbitrators and affirm its election to exercise such right. If the County Board
+fails to accept the arbitrator's decision and affirm its election to purchase within
+the 90-day period, the rights of the County to purchase shall expire.
+(Code 1980, § 7-84; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-19, 6-2-1986; Ord.
+No. 86-O-20, 6-2-1986.)
+Sec. 78-93. - Transfer of ownership to grantor.
+In those circumstances wherein the County shall have elected to purchase ownership
+of a grantee's cable television system or any of its assets, the County shall, unless
+the grantee shall agree to some other terms, pay in cash to the grantee the price
+of such assets within 12 months following the date upon which the election to purchase
+becomes irrevocable. Title to the system or assets shall pass to the County upon such
+payment.
+(Code 1980, § 7-85; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-19, 6-2-1986; Ord.
+No. 86-O-20, 6-2-1986.)
+Sec. 78-94. - Grantee's obligation as trustee.
+(a)
+At all times from the expiration or revocation of a franchise and until either a grantee
+transfers to the County or other succeeding operator of the system all of its rights,
+title and interest to all assets, real and personal, related to its cable television
+system or the County's right to either acquire or assign its rights to acquire any
+of the grantee's assets expires without the County having exercised such a right,
+whichever occurs first, the grantee shall have a duty to such successor as a trustee
+holding such assets for the benefit of such successor and the grantee shall not sell
+any of the system assets nor shall the grantee make any physical, material, or administrative
+operational changes that would tend to:
+(1)
+Degrade the quality of service to the subscribers;
+(2)
+Decrease gross revenues; or
+(3)
+Materially increase expenses without the expressed permission, in writing, of the
+County or its assigns.
+The grantee shall at all times operate the system in accordance with the terms of
+this article and the terms of the franchise as if the franchise had not expired or
+had not been revoked. In the event the grantee fails or refuses to operate the system
+as a trustee, the County shall have the right to apply to a court of competent jurisdiction
+for permission to name a successor trustee or operate the system itself as a trustee
+in accordance with the terms of this article and the terms of the franchise.
+(b)
+In the event of expiration or revocation of a franchise, this section shall not be
+construed to give a grantee any vested or other franchise right, but the right of
+the grantee in such circumstances shall exist only on a day-to-day basis until the
+transfer is effected.
+(c)
+For its management services during this interim period as a trustee, a grantee shall
+be entitled to receive the net profit generated during the period between the expiration
+or revocation of the franchise, as the case may be, and the transfer of title to the
+grantee's assets to the County or a successor grantee.
+(d)
+Further, this section shall in no way limit the power of the County, upon expiration
+or revocation of a franchise, to require a grantee to cease all operations whatsoever
+and/or remove its assets from the County, or otherwise exercise any rights the County
+would otherwise have.
+(Code 1980, § 7-86; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-95. - Franchise fee.
+(a)
+The grantee, in consideration of the privilege granted under the franchise for the
+operation of a cable television system, and the expense of regulation pursuant to
+the franchise an amount not to exceed five percent of the gross revenues for the quarter-year
+(or in the case of the first quarter-yearly payment, part of a quarter-year as the
+case may be), preceding January 1, April 1, July 1 and October 1 of each year, such
+payment to be payable to the Department on or before the 30th day of the month following
+the end of the quarter. Each payment shall be accompanied by a statement under oath
+from an official or representative of the grantee having the requisite knowledge to
+make such a statement certifying the gross revenues upon which the payment is based.
+The County, as provided in
+Section 78-87
+, reserves the right at any time to increase or decrease this percentage in compliance
+with applicable law. The grantee may, on the effective date of any such increase or
+decrease its monthly charges for system services by the amount of such increase or
+decrease.
+(b)
+Delinquent payments of either the franchise fee or any recomputed amount, shall bear
+interest at the rate provided by
+Chapter 34
+, Article III of this Code, the County Uniform Penalties, Interest and Procedures
+Ordinance.
+(c)
+Within 120 days of the end of each fiscal year of the grantee, the grantee shall file
+with the County Board and Department an annual report prepared, certified and audited
+by an independent certified public accountant, to be selected by the grantee and approved
+by the County Board showing the financial status of the grantee, and/or its parent
+company or general partner, and stating total gross revenues from the franchise area
+for the period reported.
+(d)
+Upon termination of the franchise, the grantee shall continue to make the quarter-yearly
+statements and certification and the annual reports as provided in this section until
+such time as all payments due the County under this article have been paid and accounted
+for to the reasonable satisfaction of the County.
+(e)
+The Department shall have the right, consistent with the provision of
+Section 78-136
+(h), to inspect the grantee's income records, the right of audit, and the recomputation
+of any amounts determined to be payable under this article. Any additional amount
+due to the County as a result of the audit shall be paid within 30 days following
+written notice to the grantee by the County, which notice shall include a copy of
+the audit report. The cost of said audit shall be borne by the grantee if it is properly
+determined, by an independent auditor chosen by the County and grantee, if necessary,
+that grantee's annual payment due to the County for the preceding year is increased
+thereby by more than five percent, otherwise, such costs shall be borne by the County.
+(Code 1980, § 7-87; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-20, 6-2-1986; Ord. No. 92-O-53, art. III, § 12(17), 11-16-1992; Ord. No.
+94-O-36, § 1, 9-20-1994.)
+Sec. 78-96. - Transfer of franchise.
+(a)
+A franchise granted under this article shall be a privilege to be held in trust by
+the grantee. It shall not be assigned, transferred, mortgaged, leased or sublet, sold
+or disposed of, transferred in trust, pledged, in whole or in part, by voluntary sale,
+merger, sale and leaseback, consolidation or otherwise or by forced or involuntary
+sale, without prior consent of the County Board expressed by resolution and then on
+only such conditions as may therein be prescribed. Said consent shall not be unreasonably
+withheld. Any sale, transfer or assignment not made according to the procedures set
+forth in this article shall render the franchise void. Any sale, transfer or assignment
+in bulk of the major part of the tangible assets of the grantee shall be considered
+an assignment and shall be subject to the provisions of this section; provided, however,
+nothing contained in this article shall prohibit the transfer of the franchise or
+tangible assets of the grantee to a wholly owned subsidiary of the grantee or its
+parent company where no defacto change of ownership or control occurs. Notwithstanding
+the provisions of this section, the grantee may mortgage, pledge or lease its assets
+or stock or any part thereof to finance the construction of the cable television system.
+However, any such mortgage, pledge, or lease shall be subject and subordinate to the
+rights of the County under this article.
+(b)
+Any sale, transfer or assignment authorized by the County Board shall be made by a
+bill of sale or similar document, an executed copy of which shall be filed with the
+County within 30 days after any such sale, transfer or assignment. The proposed assignee
+agrees to comply with all the provisions of this article and the franchise and reasonable
+amendments thereto, and must be able to provide proof of legal, technical, financial,
+and character qualifications as determined by the County.
+(c)
+Prior approval of the County Board shall be required where ownership or control of
+20 percent or more of the right of control of a grantee is acquired during the term
+of the franchise in any transaction or series of transactions by a person or group
+of persons acting in concert, none of whom owned or controlled 20 percent or more
+of such right of control, singularly or collectively on the effective date of the
+franchise. By its acceptance of a franchise, a grantee specifically grants and agrees
+that any such acquisition occurring without prior approval of the County Board shall
+render the franchise void.
+(d)
+The consent of the County Board to any sale, transfer, lease, trust, mortgage or other
+instrument of hypothecation shall not constitute a waiver or release of any of the
+rights of the County under this article and the franchise.
+(Code 1980, § 7-89; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-19, 6-2-1986; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-97. - Foreclosure, judicial sale or receivership.
+(a)
+Upon the foreclosure or other judicial sale of all or a substantial part of the system,
+or upon the termination of any lease covering all or a substantial part of the system,
+the grantee shall notify the County Board of such fact. Such notification shall be
+treated as a notification that a change in control of the grantee has taken place,
+and the provision of
+Section 78-96
+, governing the consent of the County Board to such change in control of the grantee,
+shall apply.
+(b)
+The County Board shall have the right to cancel this franchise 120 days after the
+appointment of a receiver, or trustee, to take over and conduct the business of the
+grantee, whether in receivership, reorganization, bankruptcy or other action or proceeding,
+unless such receivership or trusteeship shall have been vacated prior to the expiration
+of said 120 days, or unless:
+(1)
+Within 120 days after the election or appointment, such receiver or trustee shall
+have fully complied with all the provisions of this article and remedied all defaults
+under this article; and
+(2)
+Such receiver or trustee, within said 120 days, shall have executed an agreement,
+duly approved by a court of competent jurisdiction, whereby such receiver or trustee
+assumes and agrees to be bound by each and every provision of this article and franchise
+agreement and of the franchise granted to the grantee.
+(Code 1980, § 7-90; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-98. - Indemnification.
+(a)
+The grantee shall save and hold the County, its corporate authorities, officers, boards,
+commissions, employees and agents harmless from any injury, claim, demand, suit, judgment,
+execution, liability, debt, damage, or penalty, (hereinafter referred to as "claims")
+arising out of, resulting from, or alleged to arise out of or result from, the passage
+of this article, the granting of a franchise, or the construction, erection, installation,
+operation, maintenance of, or other activity connected with, the grantee's cable television
+system, whether such acts or omissions are those of the grantee or its officers, employees,
+agents, contractors or other persons and whether or not any such act or omission is
+authorized, allowed or prohibited by this article or the grantee's franchise. These
+damages shall include, but not be limited to, penalties arising out of copyright infringements
+and damages arising out of any failure by grantee to secure consents from the owners,
+authorized distributors or licensees of programs to be delivered by the grantee's
+cable television system. The County shall give the grantee prompt notice of the making
+of any claim, or the commencement of any action, suit or other proceeding covered
+by the provisions of this section. Further, the County shall cooperate with the grantee
+and assist in the investigation of any claim or potential claim. The grantee shall
+have the right to defend and settle any claim, and the right to enforce any right
+of contribution or indemnity against any third party who may be liable to the County
+or the grantee because of any occurrence giving rise to a claim.
+(b)
+The grantee shall pay all expenses incurred by the County in defending itself with
+regard to any and all claims mentioned in Subsection (a) of this section. These expenses
+shall include all out-of-pocket expenses, such as attorneys' fees and experts' fees,
+and shall also include the reasonable value of any services rendered by any employee
+of the County.
+(Code 1980, § 7-91; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-19, 6-2-1986; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-99. - Insurance.
+(a)
+The grantee shall maintain at its own expense and by its acceptance of a franchise
+shall be deemed to have specifically agreed that it will maintain throughout the term
+of such franchise, general comprehensive liability insurance covering all risks in
+the minimum amounts of:
+(1)
+Two million dollars for bodily injury or death to any one person and $5,000,000.00
+for bodily injury or death resulting from any one occurrence.
+(2)
+Two million dollars for property damage, including damage to County property, resulting
+from any one occurrence.
+(3)
+Five hundred thousand dollars for employers' liability and workers' compensation insurance.
+(4)
+One million dollars for comprehensive automobile liability insurance for bodily injury
+or death to any one person and $3,000,000.00 for bodily injury or death resulting
+from any one occurrence.
+(b)
+All policies of insurance required by this section shall be placed with companies
+which are qualified to write insurance in the State by the State Director of Insurance.
+(Code 1980, § 7-92; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-19, 6-2-1986; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-100. - Surety bond.
+(a)
+The grantee shall maintain throughout the term of this franchise, a faithful performance
+bond running to the County, with a good and sufficient surety to be approved by the
+County in the amount determined by multiplying the number of potential subscribers
+in the franchise area by the unit cost of rendering service to each, up to an amount
+not to exceed the sum of $100,000.00 on the condition that the grantee shall well
+and truly observe, fulfill and perform in connection with each provision, term and
+condition of this article and its franchise and that, in case of any breach, the County
+shall be entitled to recover from the principal and sureties on such bond the amount
+of any damages and all costs and attorney's fees incurred by the County, proximately
+resulting from the failure of the grantee to well and faithfully observe and perform
+under any and all of the provisions, terms and conditions which this article or its
+franchise requires it to perform.
+(b)
+No recovery by the County of any sum by reason of the bond required by this section
+shall be any limitation upon the liability of the grantee to the County, except that
+any sum received by the County by reason of such bond shall be deducted from any recovery
+which the County might have against the grantee.
+(Code 1980, § 7-93; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-19, 6-2-1986; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-101. - Letter of credit.
+Within ten days after the County has executed the franchise agreement, the grantee
+shall deposit with the County a letter of credit from a financial institution approved
+by the County Comptroller in the amount of $5,000.00 or such greater or lesser amount
+as may be specified in the franchise agreement. The form and content of such letter
+of credit shall be approved by the Cook County State's Attorney. The letter of credit
+shall be conditioned in the same manner as the bond hereinabove required and may be
+drawn on by the County to compensate itself for any of the damages or costs specified
+in
+Section 78-100
+. In particular, but without limitation, such letter of credit shall be drawn on in
+the case of any default or failure of the grantee to pay any fees, penalties, claims,
+liens, or taxes due the County or other units of government or taxing districts by
+reason of the construction, operation, or maintenance of the system. Upon drawing
+on such letter of credit for any reason, the County shall notify the grantee. The
+grantee shall, within three days of the receipt of such notification, take all action
+required to restore the letter of credit to its original full amount. The rights reserved
+to the County with respect to the letter of credit are in addition to all other rights
+of the County, whether reserved by this article or the franchise or authorized by
+law, and no action, proceeding or exercise of a right with respect to such letter
+of credit shall affect any other right the County may have.
+(Code 1980, § 7-94; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-19, 6-2-1986; Ord.
+No. 86-O-20, 6-2-1986.)
+Sec. 78-102. - Notification of expiration and renewal.
+All insurance policies, bonds, and letters of credit required by this article shall
+contain a provision requiring at least 30 days' written notice to both the County
+and the grantee of any cancellation, termination or other expiration. Notices of renewal
+of any such document shall be filed with the County prior to the date of its expiration.
+(Code 1980, § 7-95; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-19, 6-2-1986; Ord.
+No. 86-O-20, 6-2-1986.)
+Sec. 78-103. - Rights reserved to grantor.
+The County hereby expressly reserves the following rights, which shall not be deemed
+to be waived or abrogated by any franchise granted pursuant to this article:
+(1)
+To exercise its governmental powers, now or hereafter, to the full extent that such
+powers may be vested in or granted to the County.
+(2)
+To adopt, in addition to the provisions contained herein and in the franchise and
+in any existing applicable ordinances, such additional regulations as it shall find
+necessary in the exercise of its police power.
+(3)
+To renegotiate any franchise granted pursuant to this article should substantial sections
+of this article or franchise be rendered void by the Federal Communications Commission,
+or by subsequent changes in applicable Federal or State laws.
+(Code 1980, § 7-110; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-20, 6-2-1986.)
+Secs. 78-104—78-130. - Reserved.
+DIVISION 3. - OPERATIONAL REQUIREMENTS
+Sec. 78-131. - Grantee may promulgate rules.
+The grantee shall have the authority to promulgate such rules, regulations, terms
+and conditions of its business as shall be reasonably necessary to enable it to exercise
+its rights and perform its services under this article and the rules of the FCC, and
+to assure uninterrupted service to each and all of its subscribers. Such rules and
+regulations shall not be deemed to have the force of law. Such rules and regulations
+shall be filed with the County and shall not, unless the County consents in writing
+to an earlier effective date, take effect until 30 days after such filing.
+(Code 1980, § 7-116; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-132. - Rates.
+(a)
+By accepting a franchise pursuant to the terms and conditions imposed by this article,
+the grantee agrees that the County shall have the authority and right to cause the
+grantee's fees for regular subscriber service, and all other subscriber and user services,
+to the extent permitted by law or FCC rules and regulations, to conform to the provisions
+contained herein. The County shall have the authority and right to fix fees and to
+deny increases or order reduction of fees when it determines that in the absence of
+such action on its part, the grantee's fees or proposed fees do not conform to the
+stipulations contained herein.
+(b)
+The grantee shall establish connection and subscriber service rates as follows:
+(1)
+Connection charges.
+a.
+There shall be no charge for the connection of regular subscriber service within six
+months of the effective date of the franchise or within 30 days of the availability
+(including offer) of actual connection of such service to subscribers, whichever is
+later in time; except if the density is less than 40 dwelling units per street mile
+or if any subscriber is more than 150 feet from an existing subscriber or trunk line
+then there shall be a connection charge as provided in the franchise agreement.
+b.
+Subsequent to the period of time defined in Subsection (b)(1)a of this section, the
+grantee shall charge for connections under the same terms and conditions as the grantee
+charges in areas adjacent to the franchise area. If the grantee does not service an
+area adjacent to the franchise area, or services more than one adjacent area under
+different terms and conditions, the grantee shall charge for connections as provided
+in the franchise agreement.
+(2)
+System service charges.
+The grantee shall charge for system service under the same terms and conditions as
+the grantee charges in areas adjacent to the franchise area. If the grantee does not
+service an area adjacent to the franchise area, or services more than one adjacent
+area under different terms and conditions, the grantee shall charge for system service
+as provided in the franchise agreement. Except as may be otherwise provided in a franchise,
+a subscriber shall have the right to have its service disconnected without charge,
+which shall include the removal of any equipment owned by the grantee from the subscriber's
+residence. Such disconnection shall be made as soon as practicable and in no case
+later than 30 days following written notice to the grantee of same. All charges to
+subscribers and users shall be consistent with a schedule of fees for all services
+offered as established by the grantee.
+(c)
+The County Board may, after proper notice as provided for herein, hold public hearings
+to consider the necessity of regulating the subscriber and user rates charged by the
+grantee, and may, following such hearings, establish procedures for the review of
+subscriber and user rates and may order adjustments to such rates in accordance with
+the provisions of this section; provided, however, that this section shall not permit
+the County to order the grantee to rebate any fee or portion thereof charged during
+the period when such fees were not subject to regulation by the County.
+(Code 1980, § 7-96; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-20, 6-2-1986.)
+Sec. 78-133. - Rate payment.
+(a)
+Unless otherwise provided by grantee all connection charges and subscription fees
+shall be payable in advance.
+(b)
+It shall be unlawful for any person to attach or affix or to cause to be attached
+or affixed any equipment or device which allows access to or use of any cable television
+service without payment to the grantee for same.
+(Code 1980, § 7-97; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-20, 6-2-1986.)
+Sec. 78-134. - Individual service drops.
+The grantee shall make cable television service available to all residents within
+the franchise area.
+(Code 1980, § 7-98; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-20, 6-2-1986.)
+Sec. 78-135. - System description and service.
+(a)
+The cable television system to be installed by the grantee shall comply in all respects
+with the requirements set forth in the FCC's Rules for Cable Television, including
+applicable amendments thereto; provided, however, that nothing contained in this article
+shall be construed to prohibit the grantee from proposing to comply with more rigid
+technical performance requirements, in which case the grantee's application shall
+be incorporated by reference in the franchise and will be binding on the grantee.
+If the FCC should delete said requirements, the County hereby reserves the right to
+amend this article to incorporate similar standards and every franchise granted pursuant
+to this article shall be subject to such reserved power whether or not expressly so
+conditioned.
+(b)
+Applications for franchise may include proposals for the provision of public, education,
+local government and leased access channels. Such proposals by a grantee, if accepted
+by the County, shall be incorporated into the franchise.
+(c)
+The grantee shall not permit the transmission of any programming in violation of any
+Federal, State, or local law. Grantee shall inform each subscriber of the availability
+of a device capable of locking out any programming video and audio signals and shall
+provide such a device for each outlet to any subscriber upon request at cost.
+(Code 1980, § 7-99; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-19, 6-2-1986; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-136. - Operational requirements and records.
+(a)
+The grantee shall construct, operate and maintain the cable television system in full
+compliance with the rules and regulations, including applicable amendments, of the
+Federal Communications Commission and all other applicable federal, state or local
+laws and regulations, including the latest editions of the National Electrical Safety
+Code and the National Fire Protection Association National Electrical Code, or such
+other or later editions as are adopted by the County. The cable television system
+and all its parts shall be subject to inspection by the County, and the County hereby
+reserves the right to review grantee's construction plans prior to the commencement
+of construction. The County shall not, however, be required to make inspections or
+approve the grantee's system and plans, and specifically disclaims such obligation.
+The grantee shall be solely responsible for taking all steps necessary to ensure compliance
+with such laws and regulations and the safety of its system as installed.
+(b)
+The grantee shall maintain an office, within the County unless otherwise stated in
+the franchise, which shall be opened and accessible to the public with adequate telephone
+service during normal business hours. The grantee shall employ an operator or maintain
+a telephone answering service 24 hours per day, each day of the year, to receive subscriber
+complaints and to dispatch assistance in the case of any emergency or major system
+malfunction affecting a number of subscribers.
+(c)
+The grantee shall design, construct, operate and maintain the system at all times
+so that signals carried are delivered to subscribers without material degradation
+in quality (within the limitations imposed by the technical state-of-the-art).
+(d)
+Unless otherwise directed by the County, copies of all correspondence, petitions,
+reports, applications and other documents filed or submitted by the grantee with Federal
+or State agencies having appropriate jurisdiction in matters affecting cable television
+operation or received from said agencies shall be furnished simultaneously to the
+County by grantee.
+(e)
+In the case of any emergency or disaster, the grantee shall, upon request of the County,
+make available its facilities to the County, without cost, for emergency use during
+the emergency or disaster period.
+(f)
+A grantee shall, within 30 days following the acceptance of a franchise, and at least
+yearly thereafter, furnish the County with a list, showing the names and addresses
+of persons owning five percent or more of any class or series of the outstanding voting
+stock or equivalent ownership interest of the grantee, together with a roster of the
+grantee's officers and directors (or equivalent managerial personnel) and their addresses.
+(g)
+A grantee shall maintain books and records of its operations within the franchise
+area to show the following in sufficient detail, consistent with generally accepted
+accounting principles:
+(1)
+Gross revenues, by service category.
+(2)
+Capital expenditures.
+(3)
+Other items of revenue, expense or capital as reasonably requested by the County.
+(h)
+A grantee shall maintain such books and records for the franchise area specified in
+the franchise separately from any other operations; provided, however, that any items
+of revenue, expense or capital which apply to both the system in said franchise area
+and any other operations shall be reasonably allocated between all such operations,
+consistent with generally accepted accounting principles. Such books and records shall
+be retained, in any reasonable form, for a period of not less than 15 years. The County
+shall have the right to extend the retention period through the term of any renewed
+franchise.
+(i)
+The books and records of the grantee's operation within the franchise area required
+to be maintained pursuant to this section shall be made available in the grantee's
+local office during normal business hours for inspection and audit by the County within
+30 days after such request has been made.
+(j)
+Copies of the grantee's schedule of charges, contract or application forms for subscriber
+and user services, policy regarding the processing of subscriber complaints, delinquent
+subscriber disconnect and reconnect procedures, cable system rules and regulations
+and any other terms and conditions adopted as the grantee's policy in connection with
+subscribers or users shall be filed with the County and shall be made available for
+inspection by the public in the grantee's local office.
+(Code 1980, § 7-100; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-19, 6-2-1986; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-137. - Tests and performance monitoring.
+(a)
+No later than 90 days after any new or substantially rebuilt portion of the system
+is made available for service to subscribers, technical performance tests shall be
+conducted by the grantee to demonstrate full compliance with the Technical Standards
+of the FCC and
+Section 78-136
+(c). Such tests shall be performed by or under the supervision of a qualified registered
+professional engineer or an engineer with proper training and experience. A copy of
+the report shall be submitted to the County, describing test results, instrumentation,
+calibration, and test procedures, and the qualifications of the engineer responsible
+for the tests.
+(b)
+The County may require additional reasonable tests at the grantee's expense to the
+extent such tests may be performed by the grantee's employees utilizing its existing
+facilities and equipment; provided, however, that the County reserves the right to
+conduct its own tests upon reasonable notice to the grantee, and if noncompliance
+is found, the expense thereof shall be borne by the grantee. The County will endeavor
+to arrange its request for such special tests so as to minimize hardship or inconvenience
+to the grantee or to the subscriber.
+(c)
+A copy of the annual performance tests report required by the FCC shall be submitted
+to the County within 30 days of its completion.
+(d)
+The County shall have the right to employ qualified consultants if necessary or desirable
+to assist in the administration of this section or any other section of this article.
+(Code 1980, § 7-101; Ord. 84-O-35, 10-1-1984; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-138. - Street occupancy.
+(a)
+Grantee shall utilize existing poles, conduits and other facilities whenever possible,
+and shall not construct or install any new, different or additional poles, conduits
+or other facilities whether on the public way or on privately-owned property within
+the franchise area until the written approval of the County and if necessary, of the
+property owner is obtained. No location of any pole, wire-holding structure or other
+facility of the grantee shall be a vested interest and such poles, structures and
+facilities shall be removed, relocated or modified by the grantee at its own expense
+whenever the County or other governmental authority determines that the public convenience
+would be enhanced thereby. Nothing in this article or in any franchise shall be construed
+to entitle grantee to the use of any property, other than the public way.
+(b)
+Where the County, another governmental unit, or a public utility serving the franchise
+area desires to make use of the poles or other wire-holding structures of the grantee
+but agreement therefor with the grantee cannot be reached, the County may require
+the grantee to permit such use for such consideration and upon such terms as the County
+shall determine to be just and reasonable, if the County determines that the use would
+enhance the public convenience and would not unduly interfere with the grantee's operations.
+(c)
+All transmission lines, equipment and structures shall be installed and located in
+compliance with all applicable local ordinances and so as to cause minimum interference
+with the rights and reasonable convenience of property owners who adjoin any public
+way and at all times shall be kept and maintained in a safe, adequate, and substantial
+condition, and in good order and repair, consistent with the provisions of Subsection
+(e) of this section. The grantee shall at all times employ reasonable care and shall
+install and maintain in use commonly accepted methods and devices for preventing failures
+and accidents which are likely to cause damage, injuries, or nuisances to the public.
+Suitable barricades, flags, lights, flares, or other devices shall be used at such
+times and places as are reasonably required for the safety of the public. All materials
+and supplies required for barricade signs and all other traffic control devices shall
+be provided by the grantee and be in conformance with the State "Manual on Uniform
+Traffic Control Devices for Streets and Highways." Any poles or other fixtures placed
+in any public way by the grantee shall be placed and maintained in such a manner as
+not to interfere with the usual travel or other existing or projected uses of such
+public way. The grantee shall at all times comply with any and all rules and regulations
+enacted by the County with reference to construction activity in public ways.
+(d)
+Grantee shall remove, replace or relocate at its own expense, any facilities, when
+requested to do so by the County in order to facilitate the expansion or construction
+of public improvements.
+(e)
+All installations shall be underground in those areas of the franchise area where
+public utilities providing both telephone and electric service are underground. In
+areas where either telephone or electric utility facilities are aboveground, the grantee
+may install its service aboveground, provided that at such time as those facilities
+are required to be placed underground, the grantee upon reasonable written notice
+shall likewise place its services underground without additional cost to the County
+or to the individual subscriber so served within the franchise area.
+(f)
+In the event of disturbances of any public way, private property or improvement or
+either of them by the grantee, it shall, at its own expense and in a manner approved
+by the County and the owner, replace and restore such public way, private property
+or improvement in as good a condition as before the work causing such disturbance
+was done. In the event the grantee fails to perform such replacement or restoration,
+the County or the owner shall have the right to do so at the sole expense of the grantee.
+Demand for payment by the County or owner for such replacement or restoration shall
+be in writing.
+(g)
+The County, in consideration for the payment of the franchise fee, shall grant the
+grantee the right, privilege and franchise to construct, operate and maintain a cable
+television system upon the public way.
+(h)
+Whenever, in case of emergency, it becomes necessary in the judgment of the County
+to remove or damage any of the grantee's facilities, no charge shall be made by the
+grantee against the County for restoration and repair.
+(i)
+The grantee shall not cut or trim any tree, shrub or vegetation on public property
+without first obtaining authorization from the County. Any such work shall be done
+at the grantee's expense and shall be subject to the direction of the County.
+(j)
+At the request of any person holding a valid building moving permit issued by the
+County or other appropriate governmental authority and upon at least 48 hours' notice,
+the grantee shall temporarily raise, lower, or cut its wires as may be necessary to
+facilitate such move. The direct expense of such temporary changes, including stand
+by time, shall be paid by the permit holder, and the grantee shall have the authority
+to require payment in advance.
+(Code 1980, § 7-102; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-19, 6-2-1986; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-139. - Construction schedules and reports.
+(a)
+Upon accepting the franchise, the grantee shall, within 60 days, file the documents
+required to obtain all necessary Federal, State and local licenses, permits and authorizations
+required for the conduct of its business and shall submit monthly reports to the County
+on progress in this respect until all such documents are in hand. Failure of the grantee
+to pursue all necessary steps to secure the aforementioned authorizations, with due
+diligence, shall constitute a violation of this article.
+(b)
+Franchise applications shall include a schedule for construction of the cable television
+system, including a timetable for commencement of cable television service to subscribers.
+Said schedule shall be incorporated into the franchise and shall be enforceable as
+to the grantee under the provisions of this article.
+(c)
+Within 120 days after accepting a franchise, the grantee shall furnish the County
+a copy of the preliminary engineering drawings and an operating construction schedule
+setting forth target dates by area for construction activity. The drawings and schedule
+shall be updated whenever substantial changes become necessary.
+(d)
+Every three months after the start of construction, the grantee shall furnish the
+County a report on progress of construction until complete. The report shall include
+a map that clearly defines the areas wherein regular subscriber service is available.
+(Code 1980, § 7-103; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-20, 6-2-1986.)
+Sec. 78-140. - Protection of privacy.
+(a)
+The grantee shall not permit the transmission of any aural, visual, digital, or other
+signal, including "polling" the channel selection, from any subscriber's premises
+without first obtaining an informed written consent of the subscriber, which shall
+not have been obtained as a condition of any service for which the authorized transmission
+is not an essential element. The request for such permission shall be contained in
+a separate document, which specially enumerates and describes the transmissions being
+authorized and the uses of the transmissions which the grantee is authorized to make,
+and includes a prominent statement that the subscriber is authorizing the transmissions
+in full knowledge of their intended uses. Such consent shall be revocable at any time
+by the subscriber without penalty of any kind whatsoever. This provision is not intended
+to prohibit or require consent for the use or transmission of signals useful only
+for the control or measurement of system performance or used for billing subscribers.
+(b)
+The grantee shall not permit the installation of any special terminal equipment in
+any subscriber's premises that will permit transmission from subscriber's premises
+of two-way services utilizing aural, visual, digital, or other signals without first
+obtaining written permission of the subscriber as provided in Subsection (a) of this
+section.
+(c)
+The grantee, or any of its agents or employees, shall not, without the specific written
+authorization of the subscriber involved as provided in Subsection (a) of this section,
+sell or otherwise make available to any party any data or information which identifies
+the viewing habits or responses of individual subscribers.
+(Code 1980, § 7-104; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-141. - Other business activities.
+(a)
+The grantee, its subsidiaries and affiliates are specifically prohibited from engaging,
+directly or indirectly, in the sale or leasing of television receivers, radio receivers,
+or television or radio parts, except such parts and accessories required for any type
+of cable connections, such as converters and connection plugs and accessories, individually
+or with any person, anywhere in the County, whether or not for a fee or charge, and
+are further prohibited from engaging in any type of repair service to television receivers
+or radio receivers.
+(b)
+The grantee is expressly prohibited from requiring the removal or from offering to
+remove or to provide any inducements for removal of any potential or existing subscriber
+antennas as a condition for provision of service.
+(Code 1980, § 7-105; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-142. - Areawide interconnection of CATV systems.
+(a)
+Each grantee, if ordered to do so by resolution of the County Board, shall interconnect
+access channels and/or local origination channels of its CATV system with any or all
+other CATV systems in adjacent areas. Upon receiving an order to interconnect, the
+grantee shall make a good faith effort to obtain agreements for the sharing of interconnection
+costs among all interconnecting companies. The County Board may extend the time to
+interconnect or may rescind its order to interconnect upon finding that the grantee
+has made a good faith effort but has been unable to obtain a reasonable interconnection
+agreement or that the cost of the interconnection would cause an unreasonable increase
+in subscriber rates.
+(b)
+Each grantee shall cooperate with any entity established for the purpose of regulating,
+financing, or otherwise providing for the interconnection of CATV systems.
+(c)
+A grantee shall make every reasonable effort to cooperate with cable television franchise
+holders in contiguous communities in order to provide cable service to areas outside
+the grantee's franchise area.
+(Code 1980, § 7-106; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-20, 6-2-1986.)
+Sec. 78-143. - Nondiscrimination.
+The grantee shall not refuse to hire, nor discharge from employment, nor discriminate
+against any person regarding compensation, terms, conditions or privileges of employment
+because of age, sex, race, color, creed or national origin. The grantee shall take
+affirmative action to ensure that employees are treated fairly and equally during
+employment without regard to their age, sex, race, color, creed or national origin.
+The condition includes, but is not limited to, the following: recruitment advertising,
+employment interviews, employment, rates of pay, upgrading, transfer, demotion, lay-off
+and termination.
+(Code 1980, § 7-112; Ord. No. 82-O-32, 11-15-1982; Ord. No. 84-O-35, 10-1-1984; Ord.
+No. 86-O-20, 6-2-1986.)
+Sec. 78-144. - Landlord/tenant relations.
+(a)
+Neither the owner of any multiple-unit residential dwelling nor the owner's agent
+or representative shall ask, demand or receive any payment, service or gratuity in
+any form as a condition for permitting or cooperating with the installation of a cable
+service to the dwelling unit occupied by a tenant or resident requesting service.
+(b)
+Neither the owner of any multiple-unit residential dwelling nor the owner's agent
+or representative shall penalize, charge or surcharge a tenant or resident, or forfeit,
+or threaten to forfeit, any right of such tenant or resident, or discriminate in any
+way against such tenant or resident who requests or receives cable service from a
+grantee operating under a valid and existing franchise issued by the County.
+(c)
+Nothing in this section shall prohibit a person from requiring that cable television
+system facilities conform to laws and regulations and reasonable conditions necessary
+to protect safety, functioning, appearance and value of premises or the convenience
+and safety of persons or property.
+(d)
+Nothing in this section shall prohibit a person from requiring a grantee to agree
+to indemnify the owner, or the owner's agents or representatives, for damages or from
+liability for damages caused by the installation, operation, maintenance or removal
+of cable television facilities.
+(e)
+No person shall resell, without the expressed, written consent of both the grantee
+and the County Board, any cable service, program or signal transmitted by a cable
+television system operating under a franchise issued by the County for rates higher
+than the standard rates charged by the grantee for comparable services.
+(Code 1980, § 7-114; Ord. No. 84-O-35, 10-1-1984; Ord. No. 86-O-19, 6-2-1986; Ord.
+No. 86-O-20, 6-2-1986.)
