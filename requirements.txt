@@ -1,0 +1,26 @@
+# Core dependencies
+streamlit
+langchain
+openai
+faiss-cpu
+sentence-transformers
+networkx
+neo4j  # For future graph database
+
+# Data processing
+PyPDF2
+pdfplumber
+requests
+beautifulsoup4
+lxml
+selenium
+
+# Development
+pytest
+black
+flake8
+
+# Optional: For advanced features
+transformers  # Local LLM support
+pinecone-client  # Cloud vector store
+fastapi  # API backend
